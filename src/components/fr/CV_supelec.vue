@@ -1,36 +1,36 @@
 <template>
     <div class="console">
         <table>
-            <tr>
-                <td>
-                    <img src="../../assets/profil.jpg" alt="youen's picture" class="profile-picture centered">
-                </td>
-                <td>
-                &gt;first name : Youen
-                <br/>
-                &gt;last&emsp; name : Froger
-                <br>
-                &gt;nationality : French
-                <br/>
-                &gt;age : 24 years
-                
-                </td>
-            </tr>
-        </table>
-        </span>
-        
+			<tbody>
+				<tr>
+					<td>
+						<img src="../../assets/profil.jpg" alt="youen's picture" class="profile-picture centered">
+					</td>
+					<td>
+					&gt;first name : Youen
+					<br/>
+					&gt;last&emsp; name : Froger
+					<br>
+					&gt;nationality : French
+					<br/>
+					&gt;age : 24 years
+					
+					</td>
+				</tr>
+			</tbody>
+        </table>     
                 Microelectronics engineer
                 <br/>
                 <br/>
                 Interested in : paid internship
                 <br/>
                 <br/>
-        <p>
+        <section>
             I'm my in senior year, master's degree in computer science and microelectronics at Mines de St Etienne, engineering school, France.
             <br/>
             <h1>My assets:</h1>
-            <p>I'm fluent in 6 programming languages (Java, C/C++, C#, Python, Javascript, PHP), and capable in half a dozen more. I'm a fast learner and very curious. I'm especially interested in learning the latest technologies. I am independant but capable of working well in a team also.
-            </p>
+            <section>I'm fluent in 6 programming languages (Java, C/C++, C#, Python, Javascript, PHP), and capable in half a dozen more. I'm a fast learner and very curious. I'm especially interested in learning the latest technologies. I am independant but capable of working well in a team also.
+            </section>
             <br>
             <h1>
                 studies : 
@@ -40,8 +40,8 @@
                 <li><img src="../../assets/fr.jpg" alt="french flag">2017-2020 : Mines de ST Etienne (Engineering school : Computer science and Microelectronics) </li>
                 <li class="tab"><img src="../../assets/tw.jpg" alt="taiwanese flag">September 2019-January 2020 : Exchange studies at National Taiwanese University (Digital communications and advanced Microelectronics)</li>
             </ul>
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>
                 Professional experience : 
             </h1>
@@ -50,26 +50,26 @@
                 <li>2018-2020 : Part time work on TheBigQuiver, surfboard online rental platform : web developpement and 3-person team managment </li>
                 
             </ul>
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>
                 Other skills : 
             </h1>
             Git, Linux, Debian, WSL, OpenGL, HTML/CSS, SQL, Trello, Vue/Angular/React, Express, microcontrolers, embeded systems, sensors.
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>Languages and interests</h1>
             French - English (fluent, 910 TOEIC) - Japanese - Chinese - Spanish <br>
             Former student percussion and transcription, Conservatoire de St Malo <br>
             Sailing, international travel, making video games and robots as a hobby
-        </p>
-        <p class="notPrint last">
+        </section>
+        <section class="notPrint last">
             <br>
             <br>
             You can print this CV, if you use the browser option it will not be black
             <br>
             <img src="../../assets/fr.jpg" alt="french flag">Vous pouvez aussi lire la version française <router-link :to="{name:'FrCV'}">ici !</router-link>
-        </p>
+        </section>
     </div>
 </template>
 <style scoped>
@@ -118,9 +118,11 @@ display: inline-block;
     }
 }
 </style>
+<script>
 export default {
     mounted:function(){
         let title = document.getElementsByTagName("title")[0]
         title.text = "Youen FROGER's english CV"
     }
 }
+</script>

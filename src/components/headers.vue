@@ -8,7 +8,7 @@
         </router-link>
     </template>
 </nav>
-</div>
+
 </template>
 
 <script>

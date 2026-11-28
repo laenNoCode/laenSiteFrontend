@@ -1,33 +1,34 @@
 <template>
     <div class="console">
         <table>
-            <tr>
-                <td>
-                    <img src="../../assets/profil.jpg" alt="youen's picture" class="profile-picture centered">
-                </td>
-                <td>
-                &gt;first name : Youen
-                <br/>
-                &gt;last&emsp; name : Froger
-                <br>
-                &gt;nationality : French
-                <br/>
-                &gt;age : 25 years
-                
-                </td>
-            </tr>
+			<tbody>
+				<tr>
+					<td>
+						<img src="../../assets/profil.jpg" alt="youen's picture" class="profile-picture centered">
+					</td>
+					<td>
+					&gt;first name : Youen
+					<br/>
+					&gt;last&emsp; name : Froger
+					<br>
+					&gt;nationality : French
+					<br/>
+					&gt;age : 25 years
+					
+					</td>
+				</tr>
+			</tbody>
         </table>
-        </span>
         
                 Microelectronics engineer/software developper
                 <br/>
                 <br/>
-        <p>
+        <section>
            I graduated in 2021 from the Mines de saint-Etienne engineering school <br>
             <br/>
             <h1>My assets:</h1>
-            <p>I'm fluent in 6 programming languages (Java, C/C++, C#, Python, Javascript, PHP), and capable in half a dozen more. I'm a fast learner and very curious. I'm especially interested in learning the latest technologies. I am independant but capable of working well in a team also. I currently am learning os developpement.
-            </p>
+            <section>I'm fluent in 6 programming languages (Java, C/C++, C#, Python, Javascript, PHP), and capable in half a dozen more. I'm a fast learner and very curious. I'm especially interested in learning the latest technologies. I am independant but capable of working well in a team also. I currently am learning os developpement.
+            </section>
             <br>
             <h1>
                 studies : 
@@ -37,8 +38,8 @@
                 <li><img src="../../assets/fr.jpg" alt="french flag">2017-2021 : Mines de ST Etienne (Engineering school : Computer science and Microelectronics) </li>
                 <li class="tab"><img src="../../assets/tw.jpg" alt="taiwanese flag">September 2019-January 2020 : Exchange studies at National Taiwanese University (Digital communications and advanced Microelectronics)</li>
             </ul>
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>
                 Professional experience : 
             </h1>
@@ -47,27 +48,27 @@
                 <li>2018-2020 : Part time work as lead developper on TheBigQuiver, surfboard online rental platform : web developpement and 3-person team managment </li>
                 <li>2021 : 6 month internship in Fenotek, developping a solution to automate the configuration process of visiophones, bugfix. Scalable approach from scratch. </li>
             </ul>
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>
                 Other skills : 
             </h1>
             Git, Linux, Debian, WSL, OpenGL, HTML/CSS, SQL, Trello, Vue/Angular/React, Express, microcontrolers, embeded systems, sensors, os developpement.
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>Languages and interests</h1>
             French - English (fluent, 910 TOEIC) - Japanese - Chinese - Spanish <br>
             Former student percussion and transcription, Conservatoire de St Malo <br>
             Sailing, international travel, making video games and robots as a hobby<br>
             White hat hacking. Hobby os dev (x86/x86_64)
-        </p>
-        <p class="notPrint last">
+        </section>
+        <section class="notPrint last">
             <br>
             <br>
             You can print this CV, if you use the browser option it will not be black
             <br>
             <img src="../../assets/fr.jpg" alt="french flag">Vous pouvez aussi lire la version française <router-link :to="{name:'FrCV'}">ici !</router-link>
-        </p>
+        </section>
     </div>
 </template>
 <style scoped>
@@ -117,9 +118,11 @@ display: inline-block;
     }
 }
 </style>
+<script>
 export default {
     mounted:function(){
         let title = document.getElementsByTagName("title")[0]
         title.text = "Youen FROGER's english CV"
     }
 }
+</script>

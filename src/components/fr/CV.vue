@@ -2,34 +2,35 @@
     
     <div class="console">
         <table>
-            <tr>
-                <td>
-                    <img src="../../assets/profil.jpg" alt="youen's picture" class="profile-picture centered">
-                </td>
-                <td>
-                &gt;prénom&emsp;&emsp;&emsp;&emsp;&emsp; : Youen
-                <br/>
-                &gt;nom&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : Froger
-                <br>
-                &gt;nationalité : Française
-                <br/>
-                &gt;âge&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : 26 ans
-                
-                </td>
-            </tr>
+			<tbody>
+				<tr>
+					<td>
+						<img src="../../assets/profil.jpg" alt="youen's picture" class="profile-picture centered">
+					</td>
+					<td>
+					&gt;prénom&emsp;&emsp;&emsp;&emsp;&emsp; : Youen
+					<br/>
+					&gt;nom&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : Froger
+					<br>
+					&gt;nationalité : Française
+					<br/>
+					&gt;âge&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : 26 ans
+					
+					</td>
+				</tr>
+			</tbody>
         </table>
-        </span>
         
                 Ingénieur spécialisé en Microélectronique et Informatique.
                 <br/>
                 <br/>
-        <p>
+        <section>
             J'ai été diplomé en 2021 de l'école d'ingénieur des Mines de saint Étienne.
             <br/>
             <h1>Mes atouts</h1>
-            <p>
+            <section>
             Je sais programmer en de nombreux langages, je suis passionné et je cherche toujours à creuser plus loin afin de comprendre le mieux possible le monde qui m'entoure, en particulier le monde de la technologique. Je suis très curieux, rigoureux et j'apprends vite, ce qui me permet d'être pluri-disciplinaire, notamment dans le domaine de l'informatique où mes compétences vont de la microélectronique et de l'électronique au développement web en passant par la robotique et la mécanique. Je suis autonome mais également capable de travailler dans une équipe. Je parle anglais couramment, ce qui m'a permis de voyager et d'échanger avec des personnes de cultures différentes. Je suis sensible à l'efficacité énergétique, à l'opensource et à la cybersécurité.
-            </p>
+            </section>
             <br class="smallLine">
             <h1>
                 Études : 
@@ -39,8 +40,8 @@
                 <li><img src="../../assets/fr.jpg" alt="drapeau de France"> 2017-2020 : Mines de ST Étienne (école d'ingénieur, spécialité Microélectronique et Informatique) </li>
                 <li class="tab"><img src="../../assets/tw.jpg" alt="drapeau de Taiwan">Septembre 2019-Janvier 2020 : Échange académique à National Taiwanese University (Communication numérique et microélectronique avancée)</li>
             </ul>
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>
                 Expérience professionnelle : 
             </h1>
@@ -55,8 +56,8 @@
                 </li>
                 <li class="tab">2023 : Vacation : enseignement de l'Informatique au moyen du langage C aux premières années du cursus Mécatronique à l'ENS Rennes</li>
             </ul>
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>
                 Projets d'étude : 
             </h1>
@@ -65,8 +66,8 @@
                 <li>2019 : Réalisation de l'asservissement numérique d'un robot dans le cadre de la coupe de france de robotique 2019</li>
                 <li>Controle du parking d'une flotte de robots sur une carte STM32 en utilisant la communication zigbee et bluetooth</li>
             </ul>
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>
                 Compétences connexes : 
             </h1>
@@ -75,21 +76,21 @@
             <br/>Frameworks : OpenGL, Trello, Vue/Angular/React, Express, numpy, scipy, Unity.
             <br/>Hardware : Microcontrôleurs, systèmes embarqués, capteurs, conception microélectronique.
             <br/>Autres : Réseau/CISCO, Cybersécurité(1160 points sur root-me), électronique, Xilinx Vivado, contrôle optimal.
-        </p>
-        <p>
+        </section>
+        <section>
             <h1>Langues et interêts</h1>
             Français - Anglais (courant, 910 TOEIC) - Japonais (débutant) - Chinois(débutant) - Espagnol (débutant) <br>
             Formation musicale et percussions au conservatoire de St Malo durant 9 ans<br>
             Voile, voyage à l'international, fabrication de jeux vidéos et de robots amateurs, white hat hacking.
             Développement OS (x86/x86_64).
-            </p>
+            </section>
             
-            <p class="notPrint last">
+            <section class="notPrint last">
             <br>
             <br>
             Vous pouvez imprimer ce CV, il ne sera pas noir
             <br>
-        </p>
+        </section>
     </div>
 </template>
 <style scoped>
